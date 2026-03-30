@@ -1,0 +1,15 @@
+{
+  "name": "interview-test",
+  "version": "1.0.0",
+  "description": "A coding competency test for the Witches Map Development Intern",
+  "main": "reverse.js",
+  "scripts": {
+    "test": "vitest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "vitest": "^4.1.0"
+  }
+}
